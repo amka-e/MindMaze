@@ -1,0 +1,214 @@
+/* Base font and layout */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e0f7fa, #80deea);
+  color: #222;
+  margin: 0;
+  padding: 20px;
+  
+  /* Center container horizontally and give some top padding */
+  display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: flex-start; /* vertical: start but not stuck at top */
+  min-height: 100vh;
+}
+
+.container {
+  background-color: #ffffffdd;
+  max-width: 480px;
+  width: 100%;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: center;
+
+  /* Add a little margin on top so it's not glued to the top */
+  margin-top: 50px;  /* or adjust as you like */
+}
+
+
+/* Headings */
+h1 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+  color: #00796b;
+}
+
+h2 {
+  font-weight: 600;
+  font-size: 1.8rem;
+  margin-bottom: 18px;
+  color: #004d40;
+}
+
+h3 {
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #00796b;
+}
+
+/* Paragraph and tips */
+p, ul {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333;
+  margin: 0 0 15px 0;
+}
+
+ul {
+  text-align: left;
+  margin-left: 25px;
+}
+
+/* Buttons */
+button {
+  background-color: #00796b;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  margin: 15px 5px 0 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+button:hover,
+button:focus {
+  background-color: #004d40;
+  outline: none;
+}
+
+/* Form questions */
+.question {
+  margin-bottom: 20px;
+  text-align: left;
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: #004d40;
+}
+
+/* Inputs */
+input[type="radio"] {
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* Progress bar */
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #ddd;
+  border-radius: 8px;
+  margin: 10px 0 20px 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #00796b;
+  border-radius: 8px;
+  transition: width 0.3s ease;
+}
+
+/* Score circle */
+#scoreCircle {
+  font-weight: 700;
+  font-size: 3rem;
+  margin: 15px auto 10px auto;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: conic-gradient(#76c7c0 0%, #ddd 0%);
+  color: #004d40;
+  user-select: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Theme toggle container */
+.theme-toggle-container {
+  text-align: right;
+  margin-bottom: 15px;
+}
+
+/* Tips section */
+#tips ul {
+  margin-top: 10px;
+}
+
+/* Past scores section styling */
+#history {
+  margin-top: 25px;
+  padding: 15px 20px;
+  border-top: 2px solid #ccc;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  font-size: 1rem;
+  color: #444;
+  text-align: left;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+  background: linear-gradient(135deg, #121212, #263238);
+  color: #eee;
+}
+
+body.dark-mode .container {
+  background-color: #1e1e1edd;
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1);
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode .question {
+  color: #80cbc4;
+}
+
+body.dark-mode p,
+body.dark-mode ul,
+body.dark-mode #tips,
+body.dark-mode #history {
+  color: #ccc;
+}
+
+body.dark-mode button {
+  background-color: #004d40;
+  color: #a7ffeb;
+}
+
+body.dark-mode button:hover,
+body.dark-mode button:focus {
+  background-color: #00796b;
+}
+
+body.dark-mode .progress-bar {
+  background: #444;
+}
+
+body.dark-mode .progress-fill {
+  background: #80cbc4;
+}
+
+body.dark-mode #scoreCircle {
+  color: #a7ffeb;
+  box-shadow: 0 4px 10px rgba(135, 255, 231, 0.5);
+  background: conic-gradient(#80cbc4 0%, #555 0%);
+}
+.question {
+  display: none;
+}
+.question.active {
+  display: block;
+}

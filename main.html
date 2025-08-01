@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MindMaze: Wellness Quiz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="theme-toggle-container">
+    <button id="themeToggle" aria-label="Toggle dark/light mode">🌗 Toggle Dark Mode</button>
+  </div>
+
+<button id="musicBtn">▶️ Play Music</button>
+ <audio id="backgroundMusic" loop>
+  <source src="audio/deep-sleep-music2.mp3" type="audio/mp3" />
+</audio>
+  <div class="container">
+    <h1>🧠 MindMaze</h1>
+      <form id="quizForm">
+    <div class="question active">
+      <label>🛌 How many hours do you sleep on average?</label><br />
+      <input type="radio" name="q1" value="10" /> 8+<br />
+      <input type="radio" name="q1" value="5" /> 6-7<br />
+      <input type="radio" name="q1" value="0" /> &lt;6
+    </div>
+    <div class="question">
+      <label>💻 How many hours of screen time daily?</label><br />
+      <input type="radio" name="q2" value="0" /> 8+<br />
+      <input type="radio" name="q2" value="5" /> 4-7<br />
+      <input type="radio" name="q2" value="10" /> &lt;4
+    </div>
+    <div class="question">
+      <label>🥗 How healthy is your diet?</label><br />
+      <input type="radio" name="q3" value="10" /> Very<br />
+      <input type="radio" name="q3" value="5" /> Sometimes<br />
+      <input type="radio" name="q3" value="0" /> Rarely
+    </div>
+    <div class="question">
+      <label>😊 How often do you socialize in person?</label><br />
+      <input type="radio" name="q4" value="10" /> Regularly<br />
+      <input type="radio" name="q4" value="5" /> Occasionally<br />
+      <input type="radio" name="q4" value="0" /> Rarely
+    </div>
+    <div class="question">
+      <label>😴 How often do you feel stressed?</label><br />
+      <input type="radio" name="q5" value="0" /> Frequently<br />
+      <input type="radio" name="q5" value="5" /> Sometimes<br />
+      <input type="radio" name="q5" value="10" /> Rarely
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progress"></div>
+    </div>
+    <button type="button" id="nextBtn">Next</button>
+  </form>
+
+    <div id="result">
+      <h2>Your Wellness Score</h2>
+      <div id="scoreCircle">0%</div>
+      <p id="advice"></p>
+      <div id="tips"></div>
+      <p id="affirmation" class="affirmation"></p>
+      <button id="downloadBtn">Download Results (PDF)</button>
+      <button id="restartBtn">Take Quiz Again</button>
+    </div>
+
+    <div id="history">
+  <h3>📜 Past Wellness Scores</h3>
+  <ul id="historyList"></ul>
+</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
